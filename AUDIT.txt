@@ -1,0 +1,3 @@
+#print axioms RiemannZetaMoments.moment_one_eq
+#print axioms RiemannZetaMoments.moment_isEquiv₁
+#print axioms LeanClassics.ZetaSecondMoment.integral_norm_sq_zeta_half_isEquivalent
